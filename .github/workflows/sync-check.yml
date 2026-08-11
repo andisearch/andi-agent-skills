@@ -1,0 +1,20 @@
+name: Skill sync check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    # Daily — catches drift even if the hosted skill changes without a PR here.
+    - cron: '0 13 * * *'
+  workflow_dispatch: {}
+
+jobs:
+  sync-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node scripts/sync-skill.mjs --check

@@ -1,0 +1,24 @@
+{
+  "name": "andi",
+  "version": "0.1.0",
+  "description": "Real-time web search and page fetch via the Andi Search API — ranked, LLM-ready markdown.",
+  "author": {
+    "name": "Andi",
+    "url": "https://andiai.com"
+  },
+  "homepage": "https://docs.andiai.com",
+  "repository": "https://github.com/andisearch/andi-agent-skills",
+  "license": "Proprietary (free API tier available)",
+  "keywords": ["web-search", "search", "mcp", "fetch", "research", "andi"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Andi Web Search",
+    "shortDescription": "Real-time web search + page fetch",
+    "longDescription": "Andi Search API returns ranked, LLM-ready markdown results. Includes andi_web_search and andi_fetch_url MCP tools plus the andi-web-search skill. Requires a free ANDI_API_KEY from console.andiai.com/signup.",
+    "developerName": "Andi",
+    "category": "Productivity",
+    "capabilities": ["Interactive"],
+    "websiteURL": "https://andiai.com/"
+  }
+}

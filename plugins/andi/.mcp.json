@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "andi": {
+      "type": "http",
+      "url": "https://api.andiai.com/mcp",
+      "headers": {
+        "x-api-key": "${ANDI_API_KEY}"
+      }
+    }
+  }
+}
