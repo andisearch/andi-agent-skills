@@ -6,8 +6,9 @@ license: Proprietary (free API tier available)
 
 # Andi Web Search
 
-Real-time web search + page fetch via the Andi Search API (https://api.andiai.com).
-Returns ranked results as LLM-ready markdown.
+Real-time web search + page fetch via the Andi Search API (https://api.andiai.com), built on
+Andi's own index of tens of billions of pages. Returns ranked results as
+LLM-ready markdown.
 
 ## Setup (once)
 
