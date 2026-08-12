@@ -1,7 +1,7 @@
 {
   "name": "andi",
   "version": "0.1.0",
-  "description": "Real-time web search and page fetch via the Andi Search API — ranked, LLM-ready markdown.",
+  "description": "Real-time web search and page fetch via the Andi Search API — Andi's own index of tens of billions of pages, ranked by Trantora for meaning and credibility, returned as LLM-ready markdown.",
   "author": {
     "name": "Andi",
     "url": "https://andiai.com"
@@ -14,8 +14,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Andi Web Search",
-    "shortDescription": "Real-time web search + page fetch",
-    "longDescription": "Andi Search API returns ranked, LLM-ready markdown results. Includes andi_web_search and andi_fetch_url MCP tools plus the andi-web-search skill. Requires a free ANDI_API_KEY from console.andiai.com/signup.",
+    "shortDescription": "Real-time web search + page fetch over Andi's own index",
+    "longDescription": "Andi Search API returns ranked, LLM-ready markdown from Andi's own index of tens of billions of pages, ranked by Trantora for meaning and credibility. Includes andi_web_search and andi_fetch_url MCP tools plus the andi-web-search skill. Requires a free ANDI_API_KEY from console.andiai.com/signup.",
     "developerName": "Andi",
     "category": "Productivity",
     "capabilities": ["Interactive"],

@@ -1,8 +1,8 @@
 # andi-agent-skills
 
 Skills and plugins that let AI agents use the [Andi Search API](https://api.andiai.com) —
-real-time web search and page fetch, into ranked,
-LLM-ready markdown.
+real-time web search and page fetch over Andi's own index of tens of billions of pages,
+ranked by Trantora for meaning and credibility, returned as ranked, LLM-ready markdown.
 
 The skill content in this repo is a **synced mirror**, not an independent copy. The
 single source of truth is the hosted skill at

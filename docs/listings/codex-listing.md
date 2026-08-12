@@ -10,13 +10,14 @@ before submitting, WS9).
 **Repository:** `https://github.com/andisearch/andi-agent-skills` (path: `codex/`)
 
 **Short description (subtitle):**
-Real-time web search + page fetch
+Real-time web search + page fetch over Andi's own index
 
 **Long description:**
-Andi Search API returns ranked, LLM-ready markdown
-results. This plugin bundles the `andi-web-search` skill and a remote MCP server
-(`andi_web_search`, `andi_fetch_url` tools) so Codex can search the live web and read
-specific pages directly. Requires a free `ANDI_API_KEY` from console.andiai.com/signup.
+Andi Search API returns ranked, LLM-ready markdown from Andi's own index of tens of
+billions of pages, ranked by Trantora for meaning and credibility. This plugin bundles
+the `andi-web-search` skill and a remote MCP server (`andi_web_search`, `andi_fetch_url`
+tools) so Codex can search the live web and read specific pages directly. Requires a free
+`ANDI_API_KEY` from console.andiai.com/signup.
 
 **Developer name:** Andi
 

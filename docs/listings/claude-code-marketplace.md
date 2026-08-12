@@ -11,12 +11,13 @@ marketplace submission process points — re-check before submitting, WS9).
 **Repository:** `https://github.com/andisearch/andi-agent-skills`
 
 **One-liner:**
-Real-time web search and page fetch via the Andi Search API — results as
-ranked, LLM-ready markdown.
+Real-time web search and page fetch via the Andi Search API — Andi's own index of tens of
+billions of pages, ranked by Trantora for meaning and credibility, returned as LLM-ready
+markdown.
 
 **Description:**
-Andi is a search API that ranks
-and merges the results, and returns clean, LLM-ready markdown. This plugin adds the
+Andi Search API searches Andi's own index of tens of billions of pages, ranked by Trantora
+for meaning and credibility, and returns clean, LLM-ready markdown. This plugin adds the
 `andi-web-search` skill and connects Claude Code to Andi's remote MCP server
 (`andi_web_search` and `andi_fetch_url` tools) so Claude can search the live web and read
 specific pages without you leaving the session. Requires a free API key from

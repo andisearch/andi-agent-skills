@@ -5,7 +5,7 @@
     "name": "Andi",
     "url": "https://andiai.com"
   },
-  "description": "Andi Search API skills and plugins for AI agents — real-time web search and page fetch into LLM-ready markdown.",
+  "description": "Andi Search API skills and plugins for AI agents — real-time web search and page fetch over Andi's own index of tens of billions of pages, ranked by Trantora, returned as LLM-ready markdown.",
   "plugins": [
     {
       "name": "andi",
