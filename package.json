@@ -1,6 +1,6 @@
 {
   "name": "andi-agent-skills",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "Andi Search API skills and plugins for AI agents — Claude Code marketplace, Codex plugin, and Vercel skills CLI distribution.",
   "type": "module",
@@ -15,5 +15,5 @@
     "type": "git",
     "url": "https://github.com/andisearch/andi-agent-skills"
   },
-  "license": "SEE LICENSE IN README.md"
+  "license": "MIT"
 }

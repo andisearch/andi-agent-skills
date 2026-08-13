@@ -1,6 +1,6 @@
 {
   "name": "andi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Real-time web search and page fetch via the Andi Search API — Andi's own index of tens of billions of pages, ranked by Trantora for meaning and credibility, returned as LLM-ready markdown.",
   "author": {
     "name": "Andi",
@@ -8,7 +8,7 @@
   },
   "homepage": "https://docs.andiai.com",
   "repository": "https://github.com/andisearch/andi-agent-skills",
-  "license": "Proprietary (free API tier available)",
+  "license": "MIT",
   "keywords": ["web-search", "search", "mcp", "fetch", "research", "andi"],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",

@@ -1,7 +1,7 @@
 ---
 name: andi-web-search
 description: Search the web and fetch web pages with the Andi Search API. Use when you need real-time web information, current events, research, fact-checking, documentation lookups, or to read a specific URL as clean LLM-ready markdown. Replaces slower built-in web search. Requires an Andi API key (ANDI_API_KEY).
-license: Proprietary (free API tier available)
+license: MIT
 ---
 
 # Andi Web Search

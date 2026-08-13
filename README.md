@@ -71,5 +71,9 @@ To change the skill's actual content, edit the hosted skill in
 
 ## License
 
-Proprietary — a free API tier is available. See the `license` field in
-[`skills/andi-web-search/SKILL.md`](./skills/andi-web-search/SKILL.md).
+MIT © [Andi AI](https://andiai.com) — see [LICENSE](./LICENSE) (LazyWeb Inc DBA Andi).
+
+The skill and plugin files in this repo are MIT so agents and marketplaces can copy and
+redistribute them freely. The Andi Search API itself is a proprietary hosted service (free
+tier available — https://console.andiai.com/signup); API access is governed by its own terms,
+not this license. "Andi" and "Andi AI" are trademarks of LazyWeb Inc.

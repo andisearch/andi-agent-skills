@@ -2,6 +2,16 @@
 
 All notable changes to this repo are documented here.
 
+## 0.1.2 — 2026-08-13
+
+- License: repo relicensed **MIT** (Copyright LazyWeb Inc DBA Andi) ahead of the public flip —
+  LICENSE file added; `package.json` and both plugin manifests now declare SPDX `MIT` (was the
+  non-SPDX "Proprietary (free API tier available)", which marketplace validators flag). The
+  skill/plugin files are freely redistributable; the Andi API itself remains a proprietary
+  hosted service under its own terms. README license section rewritten with the trademark note.
+- `skills/*/SKILL.md` copies re-synced from the hosted skill (frontmatter `license: MIT`,
+  changed upstream in the hosted skill).
+
 ## 0.1.1 — 2026-08-12
 
 - Plugin descriptions, README, and marketplace/Codex listing copy updated: replaced
