@@ -1,6 +1,6 @@
 {
   "name": "andi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Real-time web search and page fetch via the Andi Search API — Andi's own index of tens of billions of pages, ranked by Trantora for meaning and credibility, returned as LLM-ready markdown.",
   "author": {
     "name": "Andi",
