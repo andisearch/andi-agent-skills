@@ -26,9 +26,9 @@ curl -s "https://api.andiai.com/api/v1/search?q=QUERY&format=context" \
 - URL-encode the query. `format=context` returns markdown ready to read.
 - Useful params: `limit` (1-100), `dateRange` (`24h`/`7d`/`30d`/`1y`),
   `includeDomains`/`excludeDomains` (comma-separated), `country`/`language`
-  (ISO codes), `searchMode` (cost/speed/coverage dial — `auto` default/`fast`/
-  `low-cost`/`balanced`/`deep`/`exhaustive`; `depth`=`fast`/`deep` is a
-  deprecated alias).
+  (ISO codes), `searchMode` (`auto` default works out what each query needs;
+  pin `fast`/`low-cost`/`balanced`/`deep`/`exhaustive` for explicit control),
+  `effort` (`low`/`medium`/`high`/`max` thoroughness dial).
 - Query operators work: `site:`, `-term`, `filetype:`, `intitle:`, `"exact"`.
 - Omit `format=context` for structured JSON (`results`, `answer`, `images`,
   `news`, `related_searches`).
