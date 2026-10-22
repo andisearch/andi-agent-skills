@@ -19,7 +19,7 @@ guide: https://api.andiai.com/auth.md
 ## Search the web
 
 ```bash
-curl -s "https://api.andiai.com/api/v1/search?q=QUERY&format=context" \
+curl -s "https://api.andiai.com/api/v1/search?q=QUERY&format=context&client=andi-skill" \
   -H "x-api-key: $ANDI_API_KEY"
 ```
 
@@ -28,15 +28,45 @@ curl -s "https://api.andiai.com/api/v1/search?q=QUERY&format=context" \
   `includeDomains`/`excludeDomains` (comma-separated), `country`/`language`
   (ISO codes), `searchMode` (`auto` default works out what each query needs;
   pin `fast`/`low-cost`/`balanced`/`deep`/`exhaustive` for explicit control),
-  `effort` (`low`/`medium`/`high`/`max` thoroughness dial).
+  `effort` (`low`/`medium`/`high`/`max` thoroughness dial), `timeout`
+  (target time in ms for ranked results, 1000-30000 — a target, not a hard
+  ceiling; the search may run a little past it only to avoid a thin page; page
+  text is fetched afterwards, on top; with `searchMode=auto` it steps the mode
+  down to the richest one that fits, and an explicit `searchMode` is always honored).
 - Query operators work: `site:`, `-term`, `filetype:`, `intitle:`, `"exact"`.
 - Omit `format=context` for structured JSON (`results`, `answer`, `images`,
   `news`, `related_searches`).
 
+## Usage guidance
+
+- One question per search. Ask focused, specific queries; run separate searches for separate subjects.
+- MCP `queries` array: only for up to 5 variations/facets of the same question (fused into one result set). Never for unrelated topics.
+- Research pattern: start with one multi-query call per subject covering its facets (funding / news / status), then run focused single queries for facets the fused set left open - pivot the angle (founder name, product, domain) rather than rephrasing a failed query.
+- Let `searchMode=auto` choose depth; pin `deep`/`exhaustive` only when a first search came back thin. Add `dateRange` for news and recent events.
+- Check `corrected_query` in the response when searching brand names; re-run quoted if the correction was wrong.
+
+## Size results to a token budget
+
+`maxContentLength` caps each result's page text in characters (only with `content=true`), so
+`limit` × `maxContentLength` bounds the page text, at roughly 4 characters per token. Example for
+about 16,000 tokens:
+
+```bash
+curl -s "https://api.andiai.com/api/v1/search?q=QUERY&format=context&content=true&limit=8&maxContentLength=8000&client=andi-skill" \
+  -H "x-api-key: $ANDI_API_KEY"
+```
+
+8 results × 8,000 characters = 64,000 characters at most. Without `maxContentLength` the cap follows
+the mode: 25,000 characters per result in `fast` and `low-cost`, 100,000 in `balanced`, 250,000 in
+`deep` and `exhaustive`. Titles, descriptions and extracts are not capped by it. With `queries`,
+`limit` applies per query.
+
+Use `content=focused` instead of `content=true` when the answer may sit far down a long page: same price and cap, but each page's text is the passages that answer your query, in page order, under `[Section › Subsection]` headings, not the top of the page.
+
 ## Read a specific page
 
 ```bash
-curl -s "https://api.andiai.com/api/v1/fetch?url=ENCODED_URL&format=context" \
+curl -s "https://api.andiai.com/api/v1/fetch?url=ENCODED_URL&format=context&client=andi-skill" \
   -H "x-api-key: $ANDI_API_KEY"
 ```
 

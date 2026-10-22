@@ -1,7 +1,7 @@
 {
   "name": "andi",
   "displayName": "Andi Web Search",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Real-time web search and page fetch via the Andi Search API — Andi's own index of tens of billions of pages, ranked by Trantora for meaning and credibility, returned as LLM-ready markdown. Bundles the andi-web-search skill and a remote MCP server (andi_web_search, andi_fetch_url).",
   "author": {
     "name": "Andi",

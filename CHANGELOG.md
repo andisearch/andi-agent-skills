@@ -2,6 +2,13 @@
 
 All notable changes to this repo are documented here.
 
+## 0.1.3 — 2026-10-22
+
+- `skills/*/SKILL.md` copies re-synced from the hosted skill. The curl examples now send
+  `client=andi-skill`, so usage from copied snippets is reported under that name. The re-sync also brings in
+  sections the copies were missing: the `timeout` parameter, usage guidance (one subject per search;
+  `queries` only for variations of one question), and sizing results to a token budget with `maxContentLength`.
+
 ## 0.1.2 — 2026-08-13
 
 - License: repo relicensed **MIT** (Copyright LazyWeb Inc DBA Andi) ahead of the public flip —
