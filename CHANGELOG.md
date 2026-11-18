@@ -2,6 +2,14 @@
 
 All notable changes to this repo are documented here.
 
+## 0.1.4 — 2026-11-18
+
+- `skills/*/SKILL.md` copies re-synced from the hosted skill. Curl examples send `preset=agent`;
+  sizing results now uses `maxTokens` (16,000 by default, 24,000 on deep and exhaustive) instead of the
+  `limit` x `maxContentLength` recipe; `instant` mode and `90d` are listed; the errors section covers 503
+  (`Retry-After`), 422 reasons (one retry with `effort=max` for `blocked`/`unextractable`), `cost_dollars` and warnings.
+- README: the "coming soon" CLI install row is removed.
+
 ## 0.1.3 — 2026-10-22
 
 - `skills/*/SKILL.md` copies re-synced from the hosted skill. The curl examples now send

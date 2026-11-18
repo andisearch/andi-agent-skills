@@ -19,7 +19,6 @@ See [CLAUDE.md](./CLAUDE.md) for the sync rule.
 | Hosted well-known (no repo needed) | `npx skills add https://api.andiai.com/.well-known/skills/andi-web-search/SKILL.md` |
 | Claude Code marketplace | `/plugin marketplace add andisearch/andi-agent-skills` then `/plugin install andi@andi-agent-skills` |
 | Codex | `$skill-installer install https://github.com/andisearch/andi-agent-skills/tree/main/skills/andi-web-search` |
-| CLI (`@andiai/cli`) | `andi init` (coming soon) |
 
 All paths need a free API key — get one at
 [console.andiai.com/signup](https://console.andiai.com/signup) and set it as
