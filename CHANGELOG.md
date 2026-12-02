@@ -25,7 +25,7 @@ All notable changes to this repo are documented here.
   skill/plugin files are freely redistributable; the Andi API itself remains a proprietary
   hosted service under its own terms. README license section rewritten with the trademark note.
 - `skills/*/SKILL.md` copies re-synced from the hosted skill (frontmatter `license: MIT`,
-  changed upstream in the hosted skill).
+  changed upstream).
 
 ## 0.1.1 — 2026-08-12
 

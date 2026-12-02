@@ -65,8 +65,7 @@ npm run sync-skill
 This re-fetches `https://api.andiai.com/.well-known/skills/andi-web-search/SKILL.md` and
 overwrites every bundled copy (`skills/`, `plugins/andi/skills/`, `codex/skills/`). CI
 runs `npm run sync-skill:check` on every PR and daily on a schedule, and fails on drift.
-To change the skill's actual content, edit the hosted skill in
-`the hosted skill` and ship that first.
+To change the skill's actual content, edit the hosted skill and ship that first.
 
 ## License
 

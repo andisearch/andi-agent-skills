@@ -7,11 +7,10 @@ Guidance for Claude Code (or any agent) working in this repo.
 Every `SKILL.md` in this repo (`skills/andi-web-search/SKILL.md`,
 `plugins/andi/skills/andi-web-search/SKILL.md`,
 `codex/skills/andi-web-search/SKILL.md`) is a byte-for-byte mirror of the hosted skill at
-`https://api.andiai.com/.well-known/skills/andi-web-search/SKILL.md`. That URL is served
-by the hosted skill in `the hosted skill` — the single
+`https://api.andiai.com/.well-known/skills/andi-web-search/SKILL.md`, the single
 source of truth.
 
-- To change skill content: edit the hosted skill in the hosted skill, ship it, then run
+- To change skill content: edit the hosted skill, ship it, then run
   `npm run sync-skill` here and commit the result.
 - Never edit a `SKILL.md` in this repo directly — the next sync overwrites it, and CI
   (`.github/workflows/sync-check.yml`) fails on drift in the meantime.

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Fetches the hosted SKILL.md (single source of truth: the hosted skill in
-// the hosted skill, served at the well-known URL below)
+// Fetches the hosted SKILL.md (single source of truth,
+// served at the well-known URL below)
 // and writes it into every place this repo bundles a copy. Never hand-edit those
 // copies — this script is the only writer.
 //
