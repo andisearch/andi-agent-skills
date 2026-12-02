@@ -33,7 +33,7 @@ curl -s "https://api.andiai.com/api/v1/search?q=QUERY&format=context&preset=agen
   ceiling; the search may run a little past it only to avoid a thin page; page
   text is fetched afterwards, on top; with `searchMode=auto` it steps the mode
   down to the richest one that fits, and an explicit `searchMode` is always honored).
-- Query operators work: `site:`, `-term`, `filetype:`, `intitle:`, `"exact"`.
+- Query operators work: `site:`, `-term`, `filetype:`, `intitle:`, `author:`, `publisher:`, `"exact"`.
 - Omit `format=context` for structured JSON (`results`, `answer`, `images`,
   `news`, `related_searches`).
 
@@ -50,7 +50,7 @@ curl -s "https://api.andiai.com/api/v1/search?q=QUERY&format=context&preset=agen
 `preset=agent` already gives a 16,000-token budget (24,000 on `deep` and `exhaustive`). Send
 `maxTokens=N` (1,000-200,000) to change it. If a result is marked truncated, fetch its URL.
 
-Use `content=focused` instead of `content=true` when the answer may sit far down a long page: same price and cap, but each page's text is the passages that answer your query, in page order, under `[Section › Subsection]` headings, not the top of the page.
+Use `content=focused` instead of `content=true` when the answer may sit far down a long page: same cap, but each page's text is the passages that answer your query, in page order, under `[Section › Subsection]` headings, not the top of the page.
 
 ## Read a specific page
 
@@ -68,8 +68,8 @@ promising result in full, or whenever you already know the URL.
 - 402: out of credits — send the user to https://console.andiai.com/billing.
 - 429: rate limited — back off and retry.
 - 503: the page or service is busy — wait the `Retry-After` seconds (also `retry_after_seconds`) and retry.
-- 422 (fetch): the reply's `reason` says why. `blocked` or `unextractable`: retry once with `effort=max` (deepest paid read; needs a paid key, charged only if it succeeds; cap it with `maxCost`). Do not retry `not_found`, `site_gone` or `unsupported`. Failed fetches are free.
-- Every reply carries `cost_dollars` (what the call charged; there is no fixed price per call). A `warning` line means a parameter was changed or ignored.
+- 422 (fetch): the reply's `reason` says why. `blocked` or `unextractable`: retry once with `effort=max` (the deepest read; an API key is required; cap it with `maxCost`). Do not retry `not_found`, `site_gone` or `unsupported`. Failed fetches are not charged.
+- Every reply carries `cost_dollars` (what the call charged; there is no fixed price per call: pricing follows the effort and resources needed to get the best results for each query or retrieval). A `warning` line means a parameter was changed or ignored.
 
 ## Prefer MCP?
 
