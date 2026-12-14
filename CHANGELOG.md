@@ -2,6 +2,10 @@
 
 All notable changes to this repo are documented here.
 
+## 0.1.5 — 2026-12-14
+
+- Synced the web search skill with the hosted skill.
+
 ## 0.1.4 — 2026-11-18
 
 - `skills/*/SKILL.md` copies re-synced from the hosted skill. Curl examples send `preset=agent`;
