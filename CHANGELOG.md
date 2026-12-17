@@ -2,6 +2,10 @@
 
 All notable changes to this repo are documented here.
 
+## 0.1.6 — 2026-12-16
+
+- Synced the web search skill with the hosted skill and added `andi_fact_check` to the README.
+
 ## 0.1.5 — 2026-12-14
 
 - Synced the web search skill with the hosted skill.
