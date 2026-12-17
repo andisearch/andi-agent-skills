@@ -10,6 +10,7 @@
     {
       "name": "andi",
       "source": "./plugins/andi",
+      "version": "0.1.7",
       "description": "Real-time web search, page fetch and Andi Fact Check via the Andi Search API (andi_web_search, andi_fetch_url and andi_fact_check MCP tools, andi-web-search skill).",
       "category": "search",
       "keywords": ["web-search", "search", "mcp", "research"]
