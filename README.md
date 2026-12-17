@@ -9,7 +9,6 @@ single source of truth is the hosted skill at
 `https://api.andiai.com/.well-known/skills/andi-web-search/SKILL.md`, served directly by
 the Andi Search API. This repo exists so agents and tools that discover skills through
 GitHub (marketplaces, plugin installers, the Vercel skills CLI) can find and install it.
-See [CLAUDE.md](./CLAUDE.md) for the sync rule.
 
 ## Install
 
@@ -37,7 +36,7 @@ docs/listings/                           # draft directory/marketplace listing c
 
 Both plugins bundle the same skill and point at the same remote MCP server
 (`https://api.andiai.com/mcp`, `x-api-key` header from your `ANDI_API_KEY` environment
-variable) — `andi_web_search` and `andi_fetch_url` tools.
+variable). Andi's hosted MCP server gives you three tools: `andi_web_search`, `andi_fetch_url` and `andi_fact_check`.
 
 ## Claude Code plugin
 
